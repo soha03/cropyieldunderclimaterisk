@@ -14,8 +14,6 @@ manually. Keep observation flags and the original Eurostat labels.
 
 from __future__ import annotations
 
-import itertools
-import json
 import math
 from pathlib import Path
 from typing import Any
