@@ -201,12 +201,13 @@ This structure is a plan. Directories and scripts will be added as the workflow 
 
 ## 10. Immediate next steps
 
-1. Build a data inventory for Eurostat crop statistics and ERA5-Land.
+1. Build a data inventory for Eurostat crop statistics and ERA5-Land. See [the data inventory](docs/data_inventory.md) and the [Eurostat downloader](src/data/download_eurostat_crops.py).
 2. Verify crop, regional and temporal coverage before fixing the sample.
 3. Select a consistent regional classification and document any aggregation.
 4. Complete a structured literature search focused on spatial synchronisation and aggregate production risk.
 5. Download a small test sample and validate units, coordinates, missingness and time coverage.
-6. Freeze the first reproducible data-processing pipeline.
+6. Run the Eurostat downloader from the repository root after installing `requirements.txt`; inspect the resulting raw file and its flags before analysis.
+7. Freeze the first reproducible data-processing pipeline.
 
 ## Project status
 
