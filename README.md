@@ -41,13 +41,20 @@ The scope and wording of these questions may change after the data audit and sys
 
 The initial design will assess European regional data over approximately **2000–2023**, subject to verified data coverage and consistent definitions. The provisional primary crop pair is **common winter wheat and spelt (C1111)** and **grain maize and corn-cob-mix (C1500)**. These are operational Eurostat categories, not perfectly pure botanical categories.
 
-Provisional primary crops:
-- **C1111 – Common winter wheat and spelt:** includes common winter wheat and spelt in the Eurostat crop hierarchy. The category does not isolate spelt from common wheat.
-- **C1500 – Grain maize and corn-cob-mix:** maize harvested for grain, including corn-cob-mix under the standard Eurostat definition.
+### Primary crop 1: Common winter wheat and spelt (C1111)
 
-Not selected for the primary analysis:
-- **C1112 – Common spring wheat and spelt:** retain as a possible extension or robustness comparison if regional coverage is sufficient. Its spring sowing calendar differs from winter wheat.
-- **G3000 – Green maize:** exclude from the primary analysis because it is grown mainly for silage/forage and is not harvested for grain.
+This Eurostat category covers common winter wheat and spelt. It does not separate spelt from common wheat, so results must be interpreted for the combined statistical category. We select it because winter wheat is an important European cereal and has a distinct growing calendar: it is generally sown in autumn, develops through winter and spring, and is harvested in summer. This makes it useful for studying exposure to several stages of the annual climate cycle, including spring soil-moisture deficits and heat around flowering and grain filling. The exact exposure windows will be defined by region and supported by agronomic literature, rather than assuming one calendar fits all countries.
+
+### Primary crop 2: Grain maize and corn-cob-mix (C1500)
+
+This category covers maize harvested for grain, including corn-cob-mix under the Eurostat classification. It is selected because grain maize is an important European cereal with a growing season that is generally concentrated in the warmer part of the year. Heat and water availability during flowering and grain filling are therefore central exposures to investigate. The category is not a pure grain-maize series because corn-cob-mix is included; this limitation will be stated in the analysis and any interpretation.
+
+### Categories retained for possible extensions
+
+- **C1112 – Common spring wheat and spelt:** retain for a secondary analysis if coverage is adequate. Its spring sowing calendar differs from winter wheat, making it a useful comparison of seasonal exposure. It will not be pooled with C1111 in the main model.
+- **G3000 – Green maize:** exclude from the primary analysis. It is grown mainly for silage and forage, rather than harvested for grain. Combining it with grain maize would mix different production outputs and potentially different harvest and yield measurement conventions.
+
+The two primary categories provide a useful contrast between winter-sown wheat and warm-season grain maize, while keeping the main analysis focused on cereal production. These choices remain provisional until the regional coverage audit confirms sufficient and comparable production and harvested-area observations.
 
 The initial geographic unit under consideration is **NUTS 1**. The final unit will depend on the resolution and consistency of crop statistics and climate data. Crop selection is provisional until the country-by-year-region coverage audit is complete.
 
