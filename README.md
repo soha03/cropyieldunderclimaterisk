@@ -77,7 +77,7 @@ Regional yields will not be calculated by taking an unweighted average of lower-
 | [E-OBS](https://www.ecad.eu/download/ensembles/download.php) | Independent gridded temperature and precipitation data for robustness checks | Optional |
 | [Eurostat NUTS classification](https://ec.europa.eu/eurostat/web/nuts) | Regional boundaries and geographic harmonisation | To be checked |
 
-Data will not be treated as available until the relevant files have been retrieved and their coverage, units, metadata and licensing have been verified.
+Data will not be treated as available until the relevant files have been retrieved and their coverage, units, metadata and licensing have been verified. The source definitions, initial coverage information and extraction protocol are recorded in [the data inventory](docs/data_inventory.md).
 
 ## 6. Empirical strategy
 
