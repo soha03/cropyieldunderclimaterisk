@@ -60,11 +60,11 @@ The initial geographic unit under consideration is **NUTS 1**. The final unit wi
 
 Where crop production and harvested-area data are available at a finer regional level, aggregation will be performed using totals:
 
-\[
+$$
 \text{Yield}_{r,t} =
 \frac{\text{Production}_{r,t}}
 {\text{Harvested area}_{r,t}}
-\]
+$$
 
 Regional yields will not be calculated by taking an unweighted average of lower-level regional yields.
 
@@ -114,21 +114,21 @@ Yield anomalies will be constructed with a transparent detrending procedure. Alt
 
 A baseline panel specification may take the form:
 
-\[
+$$
 y_{r,c,t} = \alpha_{r,c} + \lambda_{c,t}
 + \beta_1 H_{r,c,t}
 + \beta_2 D_{r,c,t}
 + \beta_3 (H_{r,c,t}D_{r,c,t})
 + \varepsilon_{r,c,t}
-\]
+$$
 
 where:
 
-- \(y_{r,c,t}\) is the yield anomaly in region \(r\), for crop \(c\), in year \(t\);
-- \(H_{r,c,t}\) measures heat exposure;
-- \(D_{r,c,t}\) measures soil-moisture deficit;
-- \(\alpha_{r,c}\) denotes region-crop fixed effects;
-- \(\lambda_{c,t}\) denotes crop-year fixed effects.
+- $y_{r,c,t}$ is the yield anomaly in region $r$, for crop $c$, in year $t$;
+- $H_{r,c,t}$ measures heat exposure;
+- $D_{r,c,t}$ measures soil-moisture deficit;
+- $\alpha_{r,c}$ denotes region-crop fixed effects;
+- $\lambda_{c,t}$ denotes crop-year fixed effects.
 
 The interaction coefficient will be interpreted carefully. The specification is an initial association model, not automatically a causal design. Standard errors, dependence across regions and alternative specifications will be considered explicitly.
 
