@@ -39,13 +39,13 @@ The scope and wording of these questions may change after the data audit and sys
 
 ## 4. Geographic, temporal and crop scope
 
-The initial design will assess European regional data over approximately **2000–2023**, subject to verified data coverage and consistent definitions.
+The initial design will assess European regional data over approximately **2000–2023**, subject to verified data coverage and consistent definitions. The provisional primary crop pair is **common winter wheat and spelt (C1111)** and **grain maize and corn-cob-mix (C1500)**. These are operational Eurostat categories, not perfectly pure botanical categories.
 
 Candidate crops:
-- Common wheat
-- Grain maize
+- Common winter wheat and spelt (Eurostat C1111)
+- Grain maize and corn-cob-mix (Eurostat C1500)
 
-The initial geographic unit under consideration is **NUTS 1**. The final unit will depend on the resolution and consistency of crop statistics and climate data.
+The initial geographic unit under consideration is **NUTS 1**. The final unit will depend on the resolution and consistency of crop statistics and climate data. Crop selection is provisional until the country-by-year-region coverage audit is complete.
 
 Where crop production and harvested-area data are available at a finer regional level, aggregation will be performed using totals:
 
