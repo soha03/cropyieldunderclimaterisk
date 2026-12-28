@@ -36,7 +36,6 @@ The scope and wording of these questions may change after the data audit and sys
 - **H3:** Compound hot and dry conditions are associated with larger yield shortfalls than single-hazard exposure.
 - **H4:** Yield shortfalls are not independent across regions; spatially connected climate events may coincide with more geographically widespread production losses.
 
-These are hypotheses to test, not findings.
 
 ## 4. Geographic, temporal and crop scope
 
